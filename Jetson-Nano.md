@@ -34,13 +34,13 @@
 
 1. Follow [these instructions](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#write) w/ the image that you downloaded above. Boot the motherboard.
 
-1. Set username to `bolt` and password to `bolt2025` and Select `Log in automatically`.
+1. Set username to `abcli` and password to `abcli2025` and Select `Log in automatically`.
 
 1. [GNOME] go to `System Settings` > `Brightness & Lock`, set `Turn Screen off when inactive for` to `Never`, turn `Lock` off, disable `Require password when waking from suspend`.
 
 1. [LXDE] Select `Preferances` > `Screensaver` - change `Display Modes` -> `Mode` to `Disable Screen Saver`.
 
-1. Insert a [seed usb key](seed), open a terminal, and run `bash /media/bolt/SEED/bolt/jetson.sh`.
+1. Insert a [seed usb key](seed), open a terminal, and run `bash /media/abcli/SEED/abcli/jetson.sh`.
 
 1. Type in `sudo visudo` and add `abcli ALL=(ALL) NOPASSWD: ALL` to the end of the file.
 
