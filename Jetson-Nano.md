@@ -3,7 +3,7 @@
 1. 2 GB motherboards can be terraformed [with tensorflow 1.x](#2gb-tf-1x) or [without tensorflow](#2gb-no-tf).
 1. 4 GB motherboards can be terraformed with tensorflow [1.x](#4gb-tf-1x) or [2.x](#4gb-tf-2x).
 
-| [[GNOME.jpg]] | [[LXDE.jpg]]                                                      |
+| [[GNOME.jpeg]] | [[LXDE.jpeg]]                                                      |
 |---|---|
 | [GNOME](https://en.wikipedia.org/wiki/GNOME) - 4 GB motherboards                                        | [LXDE](https://en.wikipedia.org/wiki/LXDE) - [ref](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#setup) - 2 GB motherboards |
 
