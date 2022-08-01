@@ -5,7 +5,7 @@
 
 | [[GNOME.jpeg]] | [[LXDE.jpeg]]                                                      |
 |---|---|
-| [GNOME](https://en.wikipedia.org/wiki/GNOME) - 4 GB motherboards                                        | [LXDE](https://en.wikipedia.org/wiki/LXDE) - [ref](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#setup) - 2 GB motherboards |
+| [GNOME](https://en.wikipedia.org/wiki/GNOME) - 4 GB motherboards                                        | [LXDE](https://en.wikipedia.org/wiki/LXDE) - 2 GB motherboards |
 
 # 4GB tf 1.x
 
