@@ -3,7 +3,7 @@ The `seed` is [a set of bash instructions](https://github.com/kamangir/awesome-b
 To create a seed USB key:
 
 1. Wipe a USB key, name it `SEED`, and insert it into a machine that is running `abcli`.
-1. open a terminal and type in:
+1. In a terminal run:
 
 ```
 abcli seed . key
