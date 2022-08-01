@@ -33,13 +33,11 @@ display_rotate=2
 display_rotate=3
 ```
 
+---
 
-### known issues
+1. known issue: on `rpi4b` headless install raises `ERROR: Wheel 'tensorflow' located at /home/pi/tensorflow-2.2.0-cp37-cp37m-linux_armv7l.whl is invalid.`
+1. also see [donkeycar rpi instructions](https://docs.donkeycar.com/guide/robot_sbc/setup_raspberry_pi/).
 
-1. on `rpi4b`:
-```
-ERROR: Wheel 'tensorflow' located at /home/pi/tensorflow-2.2.0-cp37-cp37m-linux_armv7l.whl is invalid.
-``` 
 
 ## With UI
 
