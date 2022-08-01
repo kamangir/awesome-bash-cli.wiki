@@ -6,4 +6,4 @@ Open a terminal and run,
 abcli ssh ec2 <ipv4-address>
 ```
 
-Now, paste the contents of the clipboard into the terminal and wait for completion.
+Wait for the machine to boot, then paste the contents of the clipboard in the terminal and wait for completion.
