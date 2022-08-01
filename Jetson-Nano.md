@@ -1,41 +1,14 @@
-2 GB motherboards start with the GNOME desktop environment, and change to LXDE after the Ubuntu configuration is complete. 4 GB motherboards start with GNOME and stay with GNOME.
+2 GB motherboards start with the `GNOME` desktop environment, and change to `LXDE` after the Ubuntu configuration is complete. 4 GB motherboards start with `GNOME` and stay with `GNOME`.
 
 | [[GNOME.jpeg]] | [[LXDE.jpeg]]                                                      |
 |---|---|
 | [GNOME](https://en.wikipedia.org/wiki/GNOME) - 4 GB motherboards                                        | [LXDE](https://en.wikipedia.org/wiki/LXDE) - 2 GB motherboards |
 
-# 4GB tf 1.x
-
-1. download [Jetson Nano Developer Kit w/ JetPack 4.3](https://developer.nvidia.com/jetpack-43-archive)
-1. complete [step 2](#step-2).
-
-# 2GB tf 1.x
-
-1. download [Jetson Nano Developer Kit w/ JetPack 4.4](https://developer.nvidia.com/jetson-nano-2gb-jp441-sd-card-image).
-1. complete [step 2](#step-2)
-
-# 2GB no tf
-
-1. download [Jetson Nano Developer Kit w/ JetPack 4.6](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#write).
-1. complete [step 2](#step-2).
-
-# 4GB tf 2.x 🚧
-
-1. download [Jetson Nano Developer Kit w/ JetPack 4.6](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#write).
-1. complete [step 2](#step-2).
-
-
-2 GB motherboards can be set-up [with tensorflow 1.x](#2gb-tf-1x) or [without tensorflow](#2gb-no-tf). 🚧 
-1. 4 GB motherboards can be terraformed with tensorflow [1.x](#4gb-tf-1x) or [2.x](#4gb-tf-2x). 🚧 
-
 1. Download the image.
-
-| motherboard | TensorFlow version | image URL |
-|---|---|---|
-| | | |
-| | | |
-| | | |
-| | | |
+    - 2GB, no tf: [Jetson Nano Developer Kit w/ JetPack 4.6](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#write)
+    - 2GB, tf 1.x: [Jetson Nano Developer Kit w/ JetPack 4.4](https://developer.nvidia.com/jetson-nano-2gb-jp441-sd-card-image)
+    - 4GB, tf 1.x: [Jetson Nano Developer Kit w/ JetPack 4.3](https://developer.nvidia.com/jetpack-43-archive)
+    - 4GB, tf 2.x: [Jetson Nano Developer Kit w/ JetPack 4.6](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#write)
 
 1. [4 GB + faster terraform option for 2GB] Connect a network cable to the ethernet connection on the motherboard or connect one of the USB-A ports on the motherboard to a smartphone and enable USB-tethering on the phone.
 
