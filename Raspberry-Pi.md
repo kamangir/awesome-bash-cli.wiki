@@ -8,7 +8,7 @@
 
 5. `Headless` run `abcli ssh rpi <host-name>`. Then, in another terminal, run `abcli seed headless_rpi clipboard` and paste it into the ssh window.
 
-6. `With UI` insert a [seed usb key](seed), open a terminal, and run `bash /media/pi/SEED/bolt/rpi.sh`.
+6. `With UI` Insert a [seed usb key](seed), open a terminal, and run `bash /media/pi/SEED/bolt/rpi.sh`.
 
 7. `With UI` If this is a Raspberry Pi Zero, run `sudo apt install python3-opencv`.
 
