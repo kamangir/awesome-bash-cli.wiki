@@ -1,8 +1,8 @@
 2 GB motherboards start with the `GNOME` desktop environment, and change to `LXDE` after the Ubuntu configuration is complete. 4 GB motherboards start with `GNOME` and stay with `GNOME`.
 
-| [[GNOME.jpeg]] | [[LXDE.jpeg]]                                                      |
+| [[GNOME.jpeg]] | [[LXDE.jpeg]] |
 |---|---|
-| [GNOME](https://en.wikipedia.org/wiki/GNOME) - 4 GB motherboards                                        | [LXDE](https://en.wikipedia.org/wiki/LXDE) - 2 GB motherboards |
+| [GNOME](https://en.wikipedia.org/wiki/GNOME) | [LXDE](https://en.wikipedia.org/wiki/LXDE) |
 
 ---
 
