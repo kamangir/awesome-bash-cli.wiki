@@ -18,4 +18,4 @@ Find a machine that is running `abcli` and open two terminals. In the first term
 abcli seed <target-machine>
 ```
 
-Now switch to the first terminal and paste the clipboard (`Ctrl+V`).
+Now switch to the first terminal and paste the clipboard (`Ctrl+V`). Type in `abcli seed help` for details.
