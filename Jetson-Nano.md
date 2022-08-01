@@ -1,8 +1,9 @@
 1. Download the image:
-    - 2GB, no tf: [Jetson Nano Developer Kit w/ JetPack 4.6](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#write)
-    - 2GB, tf 1.x: [Jetson Nano Developer Kit w/ JetPack 4.4](https://developer.nvidia.com/jetson-nano-2gb-jp441-sd-card-image)
-    - 4GB, tf 1.x: [Jetson Nano Developer Kit w/ JetPack 4.3](https://developer.nvidia.com/jetpack-43-archive)
-    - 4GB, tf 2.x: [Jetson Nano Developer Kit w/ JetPack 4.6](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#write)
+
+    - `2GB, no tf:` [Jetson Nano Developer Kit w/ JetPack 4.6](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#write)
+    - `2GB, tf 1.x:` [Jetson Nano Developer Kit w/ JetPack 4.4](https://developer.nvidia.com/jetson-nano-2gb-jp441-sd-card-image)
+    - `4GB, tf 1.x:` [Jetson Nano Developer Kit w/ JetPack 4.3](https://developer.nvidia.com/jetpack-43-archive)
+    - `4GB, tf 2.x`: [Jetson Nano Developer Kit w/ JetPack 4.6](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#write)
 
 1. `4 GB/speedup for 2 GB:` Connect a network cable to the ethernet connection on the motherboard or connect one of the USB-A ports on the motherboard to a smartphone and enable USB-tethering on the phone.
 
