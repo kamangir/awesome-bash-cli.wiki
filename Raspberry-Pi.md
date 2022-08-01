@@ -6,21 +6,9 @@
 
 3. Open [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and select `Operating System` -> `Use custom` and select the image. Then press `Shift+Ctrl+X` to open `Advanced options`, select `Set hostname`, and enter a unique host name. Now select `Enable SSH` and `Set password` for the `pi` user to `abcli2025` and press `Save`. Proceed to write the SD Card.
 
-4. After the write is complete, reinsert the SD card and run:
+4. After the write is complete, reinsert the SD card and run `cp ~/git/awesome-bash-cli/assets/rpi/wpa_supplicant.conf /Volumes/boot/`. Then, eject the SD card, insert it into the Raspberry Pi, and turn the motherboard on, and wait for the motherboard to boot.
 
-```
-cp ~/git/awesome-bash-cli/assets/rpi/wpa_supplicant.conf /Volumes/boot/
-```
-
-Now, eject the SD card, insert it into the Raspberry Pi, and turn the motherboard on, and wait for the motherboard to boot.
-
-5. [Headless] run:
-
-```
-abcli ssh rpi <host-name>
-```
-
-Then, in another terminal, run `abcli seed headless_rpi clipboard` and paste it into the ssh window.
+5. [Headless] run `abcli ssh rpi <host-name>`. Then, in another terminal, run `abcli seed headless_rpi clipboard` and paste it into the ssh window.
 
 6. [With UI] insert a [seed usb key](seed), open a terminal, and run `bash /media/pi/SEED/bolt/rpi.sh`.
 
