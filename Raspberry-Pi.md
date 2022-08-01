@@ -1,5 +1,3 @@
-`abcli` supports different versions of Raspberry Pi, headless or with a graphical user interface.
-
 1. [Headless] Download the [latest Rapian Buster Lite](https://downloads.raspberrypi.org/raspbian_lite_latest).
 
 2. [With UI] Download [2020-02-13-raspbian-buster.zip](http://downloads.raspberrypi.org/raspbian/images/raspbian-2020-02-14/).
