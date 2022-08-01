@@ -4,4 +4,4 @@
 abcli ssh ec2 <ipv4-address>
 ```
 
-Wait for the machine to boot, then paste the contents of the clipboard in the terminal and wait for completion.
+Wait for the machine to boot, then paste the [contents of the clipboard](seed) in the terminal and wait for completion.
