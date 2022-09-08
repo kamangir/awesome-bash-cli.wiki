@@ -1,4 +1,4 @@
-Create an `ec2` instance from a template, or through the web interface,
+Create an `ec2` instance from a template, or through [aws web interface](https://aws.amazon.com/),
 
 ```bash
 abcli instance from_template
