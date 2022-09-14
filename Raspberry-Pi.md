@@ -7,13 +7,11 @@
 
 3. After the write is complete, reinsert the SD card and run `cp ~/git/awesome-bash-cli/bash/bootstrap/cookie/wpa_supplicant.conf /Volumes/boot/`. Then, eject the SD card, insert it into the Raspberry Pi, and turn the motherboard on, and wait for the motherboard to boot.
 
-4. `Headless:` run `abcli ssh rpi <host-name>`. Then, in another terminal, run `abcli seed headless_rpi clipboard` and paste it into the ssh window.
+4. `Headless:` run `abcli ssh rpi <host-name>`. Then, run `abcli seed headless_rpi clipboard` in another terminal and paste it into the ssh window.
 
 5. `With UI:` Insert a [seed usb key](seed), open a terminal, and run `bash /media/pi/SEED/abcli/rpi.sh`.
 
-6. `With UI:` If this is a Raspberry Pi Zero, run `sudo apt install python3-opencv`.
-
-7. Run `sudo nano /boot/config.txt` and uncomment the line that reads `#hdmi_force_hotplug=1`, if it exists. If you wish to rotate the screen, add one of the following to the end of this file and then reboot:
+7. `With UI:` Run `sudo nano /boot/config.txt` and uncomment the line that reads `#hdmi_force_hotplug=1`, if it exists. If you wish to rotate the screen, add one of the following to the end of this file and then reboot:
 
 ```
 display_rotate=0
