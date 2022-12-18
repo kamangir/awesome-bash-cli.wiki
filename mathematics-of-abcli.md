@@ -4,7 +4,7 @@ A significant fraction of contemporary machine learning is executed in a combina
 python app_name task \
     --input_1 <input-object-1> \
     ... \
-    -input_i <input-object-i> \
+    --input_i <input-object-i> \
     --output_1 <output-object-1> \
     ... \
     --output_j <output-object-j> \
@@ -12,6 +12,9 @@ python app_name task \
     ... \
     --arg_k <value-k>
 ```
+
+- [[objects]] 🔥 
+- [[args]] 🔥 
 
 🔥 
 
