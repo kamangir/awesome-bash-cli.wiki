@@ -1,5 +1,3 @@
-# SageMaker set-up
-
 To use on [SageMaker Studio, Jupyterlab](https://aws.amazon.com/sagemaker/) paste the `sagemaker-jupyterlab` seed 🌱,
 
 ```bash
